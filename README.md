@@ -1,6 +1,12 @@
 [![六十四境。既济变蹇，错、综、换、互，哪一条路不变？](cover.svg)](https://blowinrf-bit.github.io/I-Ching-64-Realms/)
 
-[**从一画开始**](https://blowinrf-bit.github.io/I-Ching-64-Realms/)　·　[走进既济](https://blowinrf-bit.github.io/I-Ching-64-Realms/六十四境.html#g63)　·　[下载单文件](https://github.com/blowinrf-bit/I-Ching-64-Realms/raw/refs/heads/main/六十四境.html)　·　[English](#sixty-four-realms)
+[**走进六十四境**](https://blowinrf-bit.github.io/I-Ching-64-Realms/)　·　[乾，第一步](https://blowinrf-bit.github.io/I-Ching-64-Realms/六十四境.html#g1-1)　·　[水火既济](https://blowinrf-bit.github.io/I-Ching-64-Realms/六十四境.html#g63)　·　[下载单文件](https://github.com/blowinrf-bit/I-Ching-64-Realms/raw/refs/heads/main/六十四境.html)　·　[English](#sixty-four-realms)
+
+在「出发」里选「开路 · 配一卦」。头顶放水，脚下放火，得到**水火既济**。把水和火换个位置，就到了**火水未济**。
+
+六十四卦各有一幅画。点最下面的一爻，再一层层往上走，同一卦的六幅画会讲完一段故事。点「深挖」读原句与白话，点「整页」把六步放在一起看。也可以从「地图」出发，走过村子、田野和水乡。
+
+## 同一对卦，四条路
 
 从既济出发，有四种走到未济的办法。
 
@@ -22,24 +28,24 @@
 
 </details>
 
-## 还有三处值得停一停
+## 还可以这样走
 
 | 去哪里 | 动一下手 |
 | --- | --- |
-| 立 | 选「十二消息之环」，再点「分层」。立体图上兜的一圈，摊开正好沿着菱形的边走。从复回到复，十二步，六爻各变了两次。 |
-| 径 | 点「寻径」。先比一比两卦有几条线不同，再试着一步不多地走过去。从乾到坤，最短的走法有 720 种。 |
-| 琴声 | 打开右上角的「琴声」，再从下往上拨一次。随后关掉声音，只看画面，看看自己还记得哪几声。 |
-
-想直接试六画，可点「跳过，直接到六十四卦」。如页面恢复了上次进度，进「读」，在「读哪一卦」选「63　既济」，点「走进“既济”」。
+| 认路 · 学堂 | 从一条线学起，试着用两组三画拼出一个卦名。 |
+| 认路 · 凉亭 | 遮住卦名，看画面还能认出几个？ |
+| 出发 · 沿路 | 从乾走到未济，留意每一卦为什么接着下一卦。 |
 
 ## 文件与出处
 
-[六十四境.html](六十四境.html) 是完整作品，包含样式、脚本、经传和图形。保存后用浏览器打开，无需安装。联网时可加载在线字体、前往维基文库核对原文。进度和卦札保存在当前浏览器，换设备或换网址不会自动跟随。
+[六十四境.html](六十四境.html) 是完整作品，包含样式、脚本、经传和图形。保存后用浏览器打开，无需安装。联网时可加载在线字体、前往维基文库核对原文。阅读进度保存在当前浏览器。
 
-作品由创作者与 Claude 共同完成。卦爻辞、传文与现代白话可在「读」里对照。对文字或玩法有疑问，欢迎在 [Issues](https://github.com/blowinrf-bit/I-Ching-64-Realms/issues) 写下卦名和操作步骤。仓库封面与网页入口单独制作，原作保留为单文件。
+作品由创作者与 Claude 共同完成。对文字或玩法有疑问，欢迎在 [Issues](https://github.com/blowinrf-bit/I-Ching-64-Realms/issues) 写下卦名和操作步骤。
 
 ## Sixty-Four Realms
 
-*Sixty-Four Realms* is an interactive Chinese atlas of the *I Ching*. [Start with a single line](https://blowinrf-bit.github.io/I-Ching-64-Realms/) or [enter hexagram 63](https://blowinrf-bit.github.io/I-Ching-64-Realms/六十四境.html#g63). Four different transformations lead to hexagram 64. Change the bottom line and see which path still gets you there.
+*Sixty-Four Realms* is an illustrated, interactive atlas of the *I Ching* in Chinese. Eight trigrams pair to form 64 hexagrams. Each of the 384 lines has its own scene, with the classical text and a modern reading.
 
-The complete work is a single HTML file. Its diagrams, text and music run in the browser. No build step is required.
+[Start with the first line of Qian](https://blowinrf-bit.github.io/I-Ching-64-Realms/六十四境.html#g1-1). Select the six lines from bottom to top to follow the story, or choose **整页** to see them together. Then compare [water above fire](https://blowinrf-bit.github.io/I-Ching-64-Realms/六十四境.html#g63) with [fire above water](https://blowinrf-bit.github.io/I-Ching-64-Realms/六十四境.html#g64). The same elements in reverse order close the book with a question about what remains unfinished.
+
+The complete work runs in a single HTML file. No installation or build step is required.
